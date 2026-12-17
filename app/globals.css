@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#123;background:#fff}
+header{background:#063d24;color:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+nav a{color:#fff;margin:0 10px;text-decoration:none}button{background:#c9a227;border:0;padding:8px 14px;border-radius:20px;cursor:pointer}
+.hero{padding:80px 5%;background:linear-gradient(120deg,#063d24,#0a6b3a);color:#fff;text-align:center}
+.hero h1{font-size:48px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:40px 5%}
+.card{border:1px solid #ddd;border-radius:16px;padding:24px;box-shadow:0 4px 16px #0001}
+section{padding:40px 5%}footer{background:#063d24;color:#fff;text-align:center;padding:24px}
